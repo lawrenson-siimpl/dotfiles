@@ -1,0 +1,186 @@
+{
+  "inlineChat.lineNaturalLanguageHint": false,
+  "accessibility.verbosity.inlineChat": false,
+  "catppuccin-icons.associations.extensions": {
+    "BUILD": "bazel",
+    "spec.ts": "typescript-test"
+  },
+  "catppuccin-icons.associations.files": {
+    ".bazelignore": "bazel",
+    ".bazelversion": "bazel",
+    "BUILD": "bazel",
+    "WORKSPACE": "bazel"
+  },
+  "catppuccin-icons.associations.folders": {
+    "build": "folder_download",
+    "builds": "folder_download",
+    "client": "folder",
+    "ops": "folder_workflows",
+    "server": "folder",
+    "stub": "folder_public",
+    "typings": "folder_types"
+  },
+  "catppuccin-icons.associations.languages": {
+    "typescriptreact": "typescript-react"
+  },
+  "chat.editor.fontSize": 16,
+  "chat.implicitContext.enabled": {
+    "panel": "never"
+  },
+  "codesnap.backgroundColor": "rgba(0, 0, 0, 0)",
+  "codesnap.realLineNumbers": true,
+  "diffEditor.hideUnchangedRegions.contextLineCount": 10,
+  "diffEditor.hideUnchangedRegions.enabled": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "diffEditor.renderSideBySide": false,
+  "editor.colorDecorators": false,
+  "editor.experimentalWhitespaceRendering": "font",
+  "editor.foldingStrategy": "indentation",
+  "editor.fontFamily": "Jetbrains Mono",
+  "editor.fontLigatures": "'liga' off",
+  "editor.fontSize": 16,
+  "editor.fontWeight": 100,
+  "editor.formatOnPaste": false,
+  "editor.formatOnSave": false,
+  "editor.inlineSuggest.enabled": false,
+  "editor.lightbulb.enabled": "off",
+  "editor.lineHeight": 1.55,
+  "editor.minimap.enabled": false,
+  "editor.minimap.maxColumn": 80,
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.showSlider": "always",
+  "editor.minimap.size": "fit",
+  "editor.mouseWheelScrollSensitivity": 0.28,
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.renderWhitespace": "trailing",
+  "editor.rulers": [
+    // 80
+  ],
+  "editor.stickyScroll.enabled": true,
+  "editor.tabSize": 2,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.autoReveal": false,
+  "extensions.ignoreRecommendations": true,
+  "files.associations": {
+    "\"*.repo\"": "\"ini\"",
+    "*.repo": "ini",
+    "BUILD": "starlark",
+    "CMakeLists.txt.*": "cmake",
+    "generate_commands": "python",
+    "generate_commands_test": "python",
+    "Makefile.*": "makefile",
+    "README": "plaintext"
+  },
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.go": true,
+    "**/.pytest_cache": true,
+    "**/*.sln": true,
+    "**/*.vcxproj": true,
+    "**/*.vcxproj.filters": true,
+  },
+  "files.insertFinalNewline": true,
+  "files.watcherExclude": {
+    "**/__pycache__/**": true,
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/*/**": true
+  },
+  "git.ignoreLegacyWarning": true,
+  "git.mergeEditor": true,
+  "git.openRepositoryInParentFolders": "never",
+  "git.untrackedChanges": "separate",
+  // "chat.agent.thinkingStyle": "expanded",
+  "chat.implicitContext.suggestedContext": false,
+  // "gitblame.commitUrl": "${tool.protocol}//${gitorigin.hostname}${gitorigin.port}/q/${hash}",
+  "go.lintOnSave": "off",
+  "go.vetOnSave": "off",
+  "plantuml.commandArgs": [
+    "-DGRAPHVIZ_DOT=/usr/bin/dot",
+  ],
+  "redhat.telemetry.enabled": false,
+  "search.exclude": {
+    "**/.go/**": true,
+    "**/*.sln": true,
+    "**/*.vcxproj": true,
+    "**/*.vcxproj.filters": true,
+    "**/bazel-bin/**": true,
+    "**/bazel-main/**": true,
+    "**/bazel-testlogs/**": true,
+    "**/build/**": true,
+    "**/builds/**": true,
+    "**/compile_commands.json": true,
+  },
+  "search.searchEditor.defaultNumberOfContextLines": 6,
+  "search.showLineNumbers": true,
+  "security.workspace.trust.startupPrompt": "never",
+  "security.workspace.trust.untrustedFiles": "open",
+  "telemetry.telemetryLevel": "off",
+  "terminal.external.osxExec": "Ghostty.app",
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.cursorWidth": 2,
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "terminal.integrated.fontSize": 16,
+  "terminal.integrated.hideOnStartup": "whenEmpty",
+  "terminal.integrated.lineHeight": 1.05,
+  "terminal.integrated.scrollback": 100000,
+  "update.mode": "none",
+  "update.showReleaseNotes": false,
+  "workbench.activityBar.location": "top",
+  "workbench.colorCustomizations": {
+    "tree.indentGuidesStroke": "#878787"
+  },
+  "workbench.colorTheme": "Catppuccin Mocha",
+  "workbench.editor.wrapTabs": true,
+  "workbench.iconTheme": "catppuccin-mocha",
+  "workbench.settings.applyToAllProfiles": [
+    "editor.tabSize"
+  ],
+  "workbench.sideBar.location": "right",
+  "workbench.startupEditor": "none",
+  "workbench.tree.indent": 16,
+  "workbench.tree.renderIndentGuides": "always",
+  "terminal.integrated.shellIntegration.enabled": false,
+  "terminal.integrated.defaultProfile.osx": "bash",
+  "yaml.schemas": {
+    "./.spec.json": [
+      "**/*.inc.yaml",
+      "**/debian/*.yaml",
+      "**/alpine/*.yaml"
+    ],
+    "./.info.spec.json": [
+      "image/*/info.yaml"
+    ]
+  },
+  "workbench.editor.empty.hint": "hidden",
+  "search.useIgnoreFiles": false,
+  "terminal.integrated.allowedLinkSchemes": [
+    "file",
+    "http",
+    "https",
+    "mailto",
+    "vscode",
+    "vscode-insiders",
+    "docker-desktop"
+  ],
+  "github.copilot.chat.agent.currentEditorContext.enabled": false,
+  "git.path": "/opt/homebrew/bin/git",
+  "go.editorContextMenuCommands": {
+    "testAtCursor": false,
+    "generateTestForFunction": false,
+    "playground": false
+  },
+  "go.showWelcome": false,
+  "go.survey.prompt": false,
+  "claudeCode.preferredLocation": "sidebar",
+
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "prettier.printWidth": 108
+}

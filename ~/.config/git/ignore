@@ -1,0 +1,7 @@
+# ~/.gitignore
+# Global Git Ignore
+
+develop.sh
+notepad.txt
+
+**/.claude/settings.local.json
